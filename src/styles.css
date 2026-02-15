@@ -1,1 +1,82 @@
 /* You can add global styles to this file, and also import other style files */
+*, *::after, *::before{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+:root{
+    font-family: Roboto;
+    padding: 1rem;
+    overflow: hidden;
+    color: var(--primary-text-color);
+    background-color: var(--primary-bg-color);
+    --primary-bg-color: #1D2733;
+    --primary-bg-shadow-color: rgba(0, 0, 0, 0.6);
+    --primary-text-color: white
+}
+
+/* THEMES */
+/* 
+
+//Cloud
+--primary-bg-color: #fff;
+--primary-bg-shadow-color: rgba(232,232,232,1)
+
+//Fog
+--primary-bg-color: #f5f5f5;
+--primary-bg-shadow-color: rgba(220, 220, 220, 1);
+
+//Ice
+--primary-bg-color: #f7f9fc;
+--primary-bg-shadow-color: rgba(210, 220, 240, 0.9);
+
+//Blush
+--primary-bg-color: #fff5f7;
+--primary-bg-shadow-color: rgba(240, 210, 220, 0.9);
+
+//Latte
+--primary-bg-color: #faf6f1;
+--primary-bg-shadow-color: rgba(220, 205, 190, 1);
+
+//Sand
+--primary-bg-color: #f8f4ee;
+--primary-bg-shadow-color: rgba(215, 205, 190, 1);
+
+//Sage
+--primary-bg-color: #f3f7f4;
+--primary-bg-shadow-color: rgba(200, 215, 205, 1);
+
+//Mint
+--primary-bg-color: #eefaf5;
+--primary-bg-shadow-color: rgba(190, 225, 210, 1);
+
+//Mist Blue
+--primary-bg-color: #f1f6fb;
+--primary-bg-shadow-color: rgba(200, 215, 235, 1);
+
+//Pebble
+--primary-bg-color: #f2f2f2;
+--primary-bg-shadow-color: rgba(200, 200, 200, 1);
+
+//Vanilla
+--primary-bg-color: #fffaf0;
+--primary-bg-shadow-color: rgba(230, 220, 200, 1);
+
+//Moonlight (light-dark hybrid)
+--primary-bg-color: #f0f2f5;
+--primary-bg-shadow-color: rgba(180, 185, 195, 1);
+
+//Paper
+--primary-bg-color: #fbfbf8;
+--primary-bg-shadow-color: rgba(225, 225, 215, 1);
+
+//Slate Soft
+--primary-bg-color: #eef0f3;
+--primary-bg-shadow-color: rgba(185, 190, 200, 1);
+
+//Night Fog (dark-ish but soft)
+--primary-bg-color: #1f2228;
+--primary-bg-shadow-color: rgba(0, 0, 0, 0.6);
+
+*/

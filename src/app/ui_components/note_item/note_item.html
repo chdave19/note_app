@@ -1,0 +1,102 @@
+
+<style>
+    .note-item-wrapper{
+        color: var(--primary-text-color);
+        user-select: none;
+        outline: 1px solid rgb(58, 71, 88);
+        outline-offset: -6px;
+        height: 100px;
+        width: 100%;
+        background-color: var(--primary-bg-color);
+        cursor: pointer;
+        padding: 0.4rem 0.6rem;
+        font-family: Roboto;
+        border-radius: 12px;
+        transition: background-color 10ms;
+        border: none;
+        box-shadow: 0px 3px 5px 4px var(--primary-bg-shadow-color);
+        -webkit-box-shadow: 0px 3px 5px 4px var(--primary-bg-shadow-color);
+        -moz-box-shadow: 0px 3px 5px 4px var(--primary-bg-shadow-color);
+    }
+    .destroyed{
+        animation-name: slide-out;
+        animation-duration: 1s;
+    }
+    @keyframes slide-out {
+        0%{
+            transform: translateX(0vw);
+        }
+        100%{
+            transform: translateX(100vw);
+        }
+        
+    }
+    .container{
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        padding-inline: 1rem;
+        width: 100%;
+        height: 100%;
+    }
+    .note-item-content{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        flex-grow: 2;
+    }
+    .note-item-wrapper:hover{
+        background-color: rgb(38, 62, 104);
+    }
+    .note-item-wrapper:active{
+        background-color: black;
+    }
+    .note-item-img{
+        border-radius: 50%;
+        height: 80%;
+        aspect-ratio: 1/1;
+        color: white;
+        display: grid;
+        place-content: center;
+    }
+    .note-item-img span{
+        font-size: 2rem;
+    }
+    .note-title{
+        font-family: "Permanent Marker", cursive;
+    }
+    .note-content-peek{
+        text-align: justify;
+    }
+    .animated-move{
+        animation-name: animated-move;
+        animation-duration: 0.8s;
+    }
+    @keyframes animated-move {
+        0%{
+            transform: translateY(0px);
+        }
+        100%{
+            transform: translateY(-100px);
+        }
+    }
+    .display-none{
+        display: none;
+    }
+</style>
+
+<button [class.display-none]="displayNone()" [class.animated-move]="allowAnimatedMove()" [class.destroyed]="isDeleted()" class="note-item-wrapper" id="note-item-btn" (click)="deleteNote(note().id)">
+    <div class="container">
+        <figure class="note-item-img" [style.background-color]="note().colorTheme">
+        <span>{{initials()}}</span>
+        </figure>
+        <div class="note-item-content">
+        <span class="note-title">{{note().title}}</span>
+        <span class="note-content-peek">{{note().content}}</span>
+        </div>
+        <div class="note-item-details">
+        <span>11-02-23</span>
+        <span>locked</span>
+        </div>
+    </div>
+</button>
